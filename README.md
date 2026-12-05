@@ -1,24 +1,24 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi+I'm+Fadzril+%F0%9F%91%8B;Software+Engineering+%40+UTM;Founder+of+SynGrad;IoT+%2B+ROS+2+%2B+Robotics" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi+I'm+Fadzril+%F0%9F%91%8B;Software+Engineering+%40+UTM;Software+%2B+IoT+Developer;IoT+%2B+ROS+2+%2B+Robotics" alt="Typing SVG" />
 </p>
 
 ## 👨‍💻 About Me
 
 - 🎓 Software Engineering student at **Universiti Teknologi Malaysia (UTM KL)**
-- 🚀 Founder of **[SynGrad](https://syngrad.my)**, an academic advising SaaS for Malaysian universities
 - 🔌 Diploma in Electronic Engineering (IoT), so I build hardware + software
-- 🤖 Into robotics: ROS 2, Jetson, humanoid football & autonomous car competitions
+- 🤖 Into robotics: ROS 2, Jetson, humanoid football & FIRA competitions
 - 📊 Data: Alteryx Designer Core certified · Power BI · Tableau
 - 🌱 Currently looking for a **software engineering internship**
 
 ## 🔭 Featured Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[SynGrad](https://github.com/Fadzril02/SynGrad)** | Academic advising SaaS for Malaysian universities | Python |
-| **School Canteen System (FYP)** | Cashless student-card payment terminal + vendor dashboard + parent app | ESP32 · RC522 · IoT |
-| **UTMDeal** | UTM-only second-hand marketplace web app | Web |
-| **[monash_hackathon1](https://github.com/Fadzril02/monash_hackathon1)** | Hackathon project | Dart · Flutter |
+| Project | What it is |
+|---|---|
+| **SynGrad** | Academic advising platform that helps Malaysian university students plan their studies |
+| **SmartSurat** | AI document and correspondence registration system built for JKR |
+| **UTMDeal** | UTM-only second-hand marketplace web app (team project) |
+| **FIRA Sorting Robot** | Sorting robot for the FIRA robotics competition, in collaboration with UPSI |
+| **ARC 2026 Humanoid Football** | Humanoid robot football entry in the Booster Studio simulation challenge |
 
 ## 🛠️ Tech Stack
 
@@ -52,9 +52,8 @@
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="www.linkedin.com/in/ahmad-fadzril-bin-ahmad-badril-1156441ba"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ahmadfadzril@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a></p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Fadzril02&color=36BCF7&style=flat-square&label=Profile+Views" alt="Profile views" />
