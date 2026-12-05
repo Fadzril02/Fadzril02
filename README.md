@@ -8,7 +8,7 @@
 - 🔌 Diploma in Electronic Engineering (IoT), so I build hardware + software
 - 🤖 Into robotics: ROS 2, Jetson, humanoid football & FIRA competitions
 - 📊 Data: Alteryx Designer Core certified · Power BI · Tableau
-- 🌱 Currently looking for a **software engineering internship**
+- 🌱 Currently looking for a **internship**
 
 ## 🔭 Featured Projects
 
