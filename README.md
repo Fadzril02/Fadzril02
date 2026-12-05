@@ -8,7 +8,7 @@
 - 🔌 Diploma in Electronic Engineering (IoT), so I build hardware + software
 - 🤖 Into robotics: ROS 2, Jetson, humanoid football & FIRA competitions
 - 📊 Data: Alteryx Designer Core certified · Power BI · Tableau
-- 🌱 Currently looking for a **internship**
+- 🌱 Currently looking for a **software engineering internship**
 
 ## 🔭 Featured Projects
 
@@ -31,8 +31,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Fadzril02&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fadzril02&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Fadzril02&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fadzril02&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
