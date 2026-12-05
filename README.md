@@ -1,4 +1,5 @@
 <p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Ahmad%20Fadzril&fontSize=50&animation=fadeIn" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi+I'm+Fadzril+%F0%9F%91%8B;Software+Engineering+%40+UTM;Software+%2B+IoT+Developer;IoT+%2B+ROS+2+%2B+Robotics" alt="Typing SVG" />
 </p>
 
@@ -58,3 +59,4 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Fadzril02&color=36BCF7&style=flat-square&label=Profile+Views" alt="Profile views" />
 </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
